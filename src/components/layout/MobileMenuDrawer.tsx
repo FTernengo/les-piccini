@@ -57,7 +57,7 @@ export default function MobileMenuDrawer() {
             {/* Header */}
             <div className="flex items-center justify-between px-6 py-5 border-b border-[var(--color-lp-border)]">
               <Link href="/" onClick={handleLink} className="heading-brand text-base tracking-[0.2em]">
-                LES PICCINI
+                GRECCI
               </Link>
               <button onClick={closeMobileMenu} className="p-1">
                 <X size={20} strokeWidth={1.5} />

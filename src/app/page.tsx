@@ -6,7 +6,7 @@ import PromoBanner from '@/components/home/PromoBanner'
 import BrandValues from '@/components/home/BrandValues'
 
 export const metadata: Metadata = {
-  title: 'Les Piccini — Fibras Naturales Peruanas',
+  title: 'GRECCI — Fibras Naturales Peruanas',
 }
 
 export default function HomePage() {

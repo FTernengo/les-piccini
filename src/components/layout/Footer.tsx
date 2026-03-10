@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="md:col-span-1">
             <h2 className="heading-brand text-lg tracking-[0.25em] text-[var(--color-gold)] mb-4">
-              LES PICCINI
+              GRECCI
             </h2>
             <p className="text-[var(--color-lp-muted)] text-xs leading-relaxed tracking-wide">
               Fibras naturales peruanas.<br />
@@ -120,7 +120,7 @@ export default function Footer() {
 
       <div className="border-t border-[#2A2420] section-pad py-6">
         <p className="text-[var(--color-lp-muted)] text-center" style={{ fontSize: '0.62rem', letterSpacing: '0.15em' }}>
-          © 2025 LES PICCINI · HECHO EN PERÚ CON FIBRAS NATURALES
+          © 2025 GRECCI · HECHO EN PERÚ CON FIBRAS NATURALES
         </p>
       </div>
     </footer>

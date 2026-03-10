@@ -10,7 +10,7 @@ export default function HeroSection() {
       {/* Hero image */}
       <Image
         src="/images/D23ADB6C-65DB-4464-BBEC-7E6427DBD39C.webp"
-        alt="Les Piccini — Fibras naturales peruanas"
+        alt="GRECCI — Fibras naturales peruanas"
         fill
         priority
         className="object-cover object-top"
@@ -37,7 +37,7 @@ export default function HeroSection() {
             lineHeight: 1,
           }}
         >
-          LES PICCINI
+          GRECCI
         </h1>
         <p
           className="text-white/90 mt-3"

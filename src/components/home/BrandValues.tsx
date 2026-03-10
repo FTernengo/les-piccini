@@ -40,7 +40,7 @@ export default function BrandValues() {
           className="text-[var(--color-cream)]"
           style={{ fontFamily: 'var(--font-display)', fontWeight: 300, fontSize: 'clamp(1.8rem, 4vw, 3rem)', letterSpacing: '0.08em' }}
         >
-          Por qué Les Piccini
+          Por qué GRECCI
         </h2>
       </motion.div>
 

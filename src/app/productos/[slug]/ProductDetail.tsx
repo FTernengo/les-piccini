@@ -254,7 +254,7 @@ export default function ProductDetail({ product }: { product: Product }) {
           <div className="flex items-center gap-3 mt-6">
             <Share2 size={14} strokeWidth={1.5} className="text-[var(--color-lp-muted)]" />
             <span className="label-caps text-[var(--color-lp-muted)]">COMPARTIR</span>
-            <a href={`https://wa.me/?text=${encodeURIComponent(`${product.name} — Les Piccini`)}`} target="_blank" rel="noopener noreferrer" className="label-caps text-[var(--color-lp-muted)] hover:text-[var(--color-lp-text)]">WA</a>
+            <a href={`https://wa.me/?text=${encodeURIComponent(`${product.name} — GRECCI`)}`} target="_blank" rel="noopener noreferrer" className="label-caps text-[var(--color-lp-muted)] hover:text-[var(--color-lp-text)]">WA</a>
             <a href={`https://www.instagram.com/grecci.pe`} target="_blank" rel="noopener noreferrer" className="label-caps text-[var(--color-lp-muted)] hover:text-[var(--color-lp-text)]">IG</a>
           </div>
 

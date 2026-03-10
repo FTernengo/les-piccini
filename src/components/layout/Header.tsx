@@ -43,7 +43,7 @@ export default function Header() {
             href="/"
             className="absolute left-1/2 -translate-x-1/2 heading-brand text-xl tracking-[0.25em] text-[var(--color-lp-text)] hover:text-[var(--color-gold)] transition-colors"
           >
-            LES PICCINI
+            GRECCI
           </Link>
 
           {/* Icons right */}

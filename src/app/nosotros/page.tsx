@@ -10,7 +10,7 @@ export default function NosotrosPage() {
       <div className="relative h-[60vh] min-h-[400px] overflow-hidden">
         <Image
           src="/images/2ABD3069-3F38-458F-A6C8-43EE935BD617.webp"
-          alt="Les Piccini — Nuestra tienda"
+          alt="GRECCI — Nuestra tienda"
           fill
           priority
           className="object-cover"

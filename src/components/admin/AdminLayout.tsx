@@ -38,7 +38,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
       <aside className="w-64 flex-shrink-0 bg-[var(--color-lp-text)] text-[var(--color-cream)] flex flex-col">
         <div className="px-6 py-6 border-b border-[#2A2420]">
           <Link href="/" className="heading-brand text-sm tracking-[0.2em] text-[var(--color-gold)]">
-            LES PICCINI
+            GRECCI
           </Link>
           <p className="label-caps text-[#7A7369] mt-1" style={{ fontSize: '0.58rem' }}>PANEL ADMIN</p>
         </div>
